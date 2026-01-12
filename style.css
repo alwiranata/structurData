@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  text-align: center;
+  padding: 30px;
+}
+
+h2 {
+  margin: 25px 0;
+}
+
+/* ================= TREE ================= */
+.tree-container {
+  position: relative;
+  width: 800px;
+  height: 360px;
+  margin: auto;
+}
+
+.node {
+  position: absolute;
+  background: #3498db;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  min-width: 80px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.tree-container svg,
+.list-container svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: visible;
+}
+
+/* POSISI NODE TREE */
+#A {
+  top: 20px;
+  left: 360px;
+}
+#B {
+  top: 120px;
+  left: 200px;
+}
+#C {
+  top: 120px;
+  left: 520px;
+}
+#D {
+  top: 240px;
+  left: 120px;
+}
+#E {
+  top: 240px;
+  left: 280px;
+}
+
+/* ================= LINKED LIST ================= */
+.list-container {
+  position: relative;
+  width: 900px;
+  height: 260px;
+  margin: 30px auto;
+}
+
+.list-node {
+  position: absolute;
+  background: #27ae60;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  min-width: 110px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* NODE TANPA ANAK (C, D, E) DIARSIR */
+.leaf-node {
+  background: repeating-linear-gradient(
+    45deg,
+    #1e8449,
+    #1e8449 10px,
+    #27ae60 10px,
+    #27ae60 20px
+  );
+}
+
+/* ================= GRAPH ================= */
+.graph-container {
+  margin-top: 80px;
+}
+
+.graph-container svg {
+  position: relative;
+}
+
+.graph-node {
+  fill: #9b59b6;
+}
+
+.graph-text {
+  fill: white;
+  font-size: 14px;
+  font-weight: bold;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+hr {
+  margin: 40px 0;
+}

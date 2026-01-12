@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Soal & Jawaban – Struktur Data</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f7;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+    .box {
+      background: #ffffff;
+      width: 80%;
+      margin: 20px auto;
+      padding: 25px 35px;
+      border-radius: 10px;
+      text-align: left;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 15px;
+    }
+
+    ul, ol {
+      margin-left: 20px;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    hr {
+      margin: 40px 0;
+    }
+
+    .answer {
+      background: #ecf9f1;
+      border-left: 5px solid #2ecc71;
+      padding: 15px 20px;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>📘 Studi Kasus Struktur Data</h1>
+
+  <!-- ================= SOAL ================= -->
+  <div class="box">
+    <h2>📝 Soal</h2>
+
+    <p>Sebuah sistem menyimpan data menggunakan tiga struktur data:</p>
+
+    <ul>
+      <li><b>Binary Tree</b> dengan node: A(2), B(5), C(2), D(4), E(7).</li>
+      Relasi tree : A → B, A → C, B → D, B → E.</li>
+      <li><b>Linked List</b> menyimpan urutan data hasil proses traversal.</li>
+      <li><b>Graph</b> menggambarkan hubungan antar node.</li>
+    </ul>
+
+    <p><b>Pertanyaan:</b></p>
+    <ol>
+      <li>Tentukan hasil traversal <b>Preorder, Inorder, dan Postorder</b>.</li>
+      <li>Tentukan urutan Linked List.</li>
+      <li>Sebutkan node yang termasuk <b>leaf</b>.</li>
+      <li>Tuliskan relasi Graph.</li>
+    </ol>
+  </div>
+
+  <hr>
+
+  <!-- ================= JAWABAN ================= -->
+  <div class="box">
+    <h2>✅ Jawaban</h2>
+
+    <div class="answer">
+      <p><b>1. Traversal Binary Tree</b></p>
+      <ul>
+        <li>Preorder: <b>A → B → D → E → C</b></li>
+        <li>Inorder: <b>D → B → E → A → C</b></li>
+        <li>Postorder: <b>D → E → B → C → A</b></li>
+      </ul>
+    </div>
+
+    <div class="answer">
+      <p><b>2. Urutan Linked List</b></p>
+      <p><b>A → B → E → C → D</b></p>
+    </div>
+
+    <div class="answer">
+      <p><b>3. Node Leaf</b></p>
+      <p><b>C, D, dan E</b></p>
+    </div>
+
+    <div class="answer">
+      <p><b>4. Relasi Graph</b></p>
+      <ul>
+        <li>A — B</li>
+        <li>A — C</li>
+        <li>B — D</li>
+        <li>B — E</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>

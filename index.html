@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Binary Tree, Linked List & Graph Visualization</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= TREE ================= -->
+    <h2>🌳 Binary Tree</h2>
+
+    <div class="tree-container">
+      <svg width="800" height="360">
+        <defs>
+          <marker
+            id="arrow"
+            markerWidth="12"
+            markerHeight="12"
+            refX="10"
+            refY="6"
+            orient="auto"
+            markerUnits="userSpaceOnUse"
+          >
+            <path d="M0,0 L0,12 L12,6 z" fill="black" />
+          </marker>
+        </defs>
+
+        <line
+          x1="400"
+          y1="70"
+          x2="260"
+          y2="120"
+          stroke="black"
+          stroke-width="2"
+          marker-end="url(#arrow)"
+        />
+        <line
+          x1="400"
+          y1="70"
+          x2="540"
+          y2="120"
+          stroke="black"
+          stroke-width="2"
+          marker-end="url(#arrow)"
+        />
+        <line
+          x1="240"
+          y1="180"
+          x2="170"
+          y2="240"
+          stroke="black"
+          stroke-width="2"
+          marker-end="url(#arrow)"
+        />
+        <line
+          x1="240"
+          y1="180"
+          x2="310"
+          y2="240"
+          stroke="black"
+          stroke-width="2"
+          marker-end="url(#arrow)"
+        />
+      </svg>
+
+      <div class="node" id="A">A (2)</div>
+      <div class="node" id="B">B (5)</div>
+      <div class="node" id="C">C (2)</div>
+      <div class="node" id="D">D (4)</div>
+      <div class="node" id="E">E (7)</div>
+    </div>
+
+    <p><strong>Preorder :</strong> <span id="pre"></span></p>
+    <p><strong>Inorder :</strong> <span id="in"></span></p>
+    <p><strong>Postorder :</strong> <span id="post"></span></p>
+
+    <hr />
+
+    <!-- ================= LINKED LIST ================= -->
+    <h2>🔗 Linked List</h2>
+
+    <div class="list-container">
+      <svg width="900" height="260">
+        <defs>
+          <marker
+            id="arrowLL"
+            markerWidth="12"
+            markerHeight="12"
+            refX="10"
+            refY="6"
+            orient="auto"
+            markerUnits="userSpaceOnUse"
+          >
+            <path d="M0,0 L0,12 L12,6 z" fill="black" />
+          </marker>
+        </defs>
+
+        <line
+          x1="240"
+          y1="100"
+          x2="310"
+          y2="100"
+          stroke="black"
+          stroke-width="2"
+          marker-end="url(#arrowLL)"
+        />
+        <line
+          x1="480"
+          y1="100"
+          x2="550"
+          y2="100"
+          stroke="black"
+          stroke-width="2"
+          marker-end="url(#arrowLL)"
+        />
+        <line
+          x1="155"
+          y1="130"
+          x2="155"
+          y2="170"
+          stroke="black"
+          stroke-width="2"
+          marker-end="url(#arrowLL)"
+        />
+        <line
+          x1="395"
+          y1="130"
+          x2="395"
+          y2="170"
+          stroke="black"
+          stroke-width="2"
+          marker-end="url(#arrowLL)"
+        />
+      </svg>
+
+      <div class="list-node" style="top: 70px; left: 80px">A (2)</div>
+      <div class="list-node" style="top: 70px; left: 320px">B (5)</div>
+      <div class="list-node leaf-node" style="top: 70px; left: 560px">
+        E (7)
+      </div>
+      <div class="list-node leaf-node" style="top: 170px; left: 80px">
+        C (4)
+      </div>
+      <div class="list-node leaf-node" style="top: 170px; left: 320px">
+        D (2)
+      </div>
+    </div>
+    <div class="desc">
+      <p>✅ <strong>Urutan Linked List:</strong> A → B → E → C → D</p>
+      <p>🎯 <strong>Node akhir (leaf):</strong> C, D, dan E</p>
+    </div>
+
+    <hr />
+
+    <!-- ================= GRAPH ================= -->
+    <h2>🕸️ Graph</h2>
+
+    <div class="graph-container">
+      <svg width="650" height="320">
+        <!-- GARIS -->
+        <line
+          x1="100"
+          y1="80"
+          x2="250"
+          y2="80"
+          stroke="black"
+          stroke-width="2"
+        />
+        <line
+          x1="250"
+          y1="80"
+          x2="400"
+          y2="80"
+          stroke="black"
+          stroke-width="2"
+        />
+        <line
+          x1="100"
+          y1="80"
+          x2="180"
+          y2="220"
+          stroke="black"
+          stroke-width="2"
+        />
+        <line
+          x1="250"
+          y1="80"
+          x2="320"
+          y2="220"
+          stroke="black"
+          stroke-width="2"
+        />
+
+        <!-- NODE -->
+        <circle cx="100" cy="80" r="26" class="graph-node" />
+        <circle cx="250" cy="80" r="26" class="graph-node" />
+        <circle cx="400" cy="80" r="26" class="graph-node" />
+        <circle cx="180" cy="220" r="26" class="graph-node" />
+        <circle cx="320" cy="220" r="26" class="graph-node" />
+
+        <!-- TEXT -->
+        <text x="100" y="80" class="graph-text">A</text>
+        <text x="250" y="80" class="graph-text">B</text>
+        <text x="400" y="80" class="graph-text">D</text>
+        <text x="180" y="220" class="graph-text">C</text>
+        <text x="320" y="220" class="graph-text">E</text>
+      </svg>
+
+      <p><strong>Keterangan Relasi Graph:</strong></p>
+      <ul style="list-style: none; padding: 0; font-size: 16px">
+        <li>🔹 A — B</li>
+        <li>🔹 B — D</li>
+        <li>🔹 A — C</li>
+        <li>🔹 B — E</li>
+      </ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
